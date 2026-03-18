@@ -1,0 +1,12 @@
+{
+  "name": "my-multi-bots",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "multi-dc run"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "multi-dc": "latest"
+  }
+}
